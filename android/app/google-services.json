@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "907338618859",
+    "project_id": "activitefirebase-fe3d9",
+    "storage_bucket": "activitefirebase-fe3d9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:907338618859:android:f2657f88fb09084ec9abae",
+        "android_client_info": {
+          "package_name": "com.example.redacteurmagazine"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr2rdSZBzsvPQxfm_Voag7Y6Quk6Sp-6Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
